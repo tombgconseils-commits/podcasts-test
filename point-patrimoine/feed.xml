@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Thomas vous explique – Le point patrimoine du matin</title>
+    <link>https://tombgconseils-commits.github.io/podcasts-test/point-patrimoine/</link>
+    <description>Chaque matin, 3 minutes d'actualité de l'économie et du patrimoine : épargne, retraite, prévoyance, fiscalité, transmission. Informations valables à la date de publication, à vérifier ; partage d'informations et vulgarisation, jamais des conseils en investissement. Textes préparés avec l'aide de l'IA, voix générée par IA. Thomas Georget, intermédiaire en assurance immatriculé à l'ORIAS sous le n° 25000463 (www.orias.fr).</description>
+    <language>fr-fr</language>
+    <copyright>© 2026 Thomas Georget</copyright>
+    <lastBuildDate>Thu, 17 Dec 2026 05:33:09 +0100</lastBuildDate>
+    <image>
+      <url>https://tombgconseils-commits.github.io/podcasts-test/point-patrimoine/cover.jpg</url>
+      <title>Thomas vous explique – Le point patrimoine du matin</title>
+      <link>https://tombgconseils-commits.github.io/podcasts-test/point-patrimoine/</link>
+    </image>
+    <itunes:image href="https://tombgconseils-commits.github.io/podcasts-test/point-patrimoine/cover.jpg" />
+    <itunes:author>Thomas Georget</itunes:author>
+    <itunes:summary>Chaque matin, 3 minutes d'actualité de l'économie et du patrimoine : épargne, retraite, prévoyance, fiscalité, transmission. Informations valables à la date de publication, à vérifier ; partage d'informations et vulgarisation, jamais des conseils en investissement. Textes préparés avec l'aide de l'IA, voix générée par IA. Thomas Georget, intermédiaire en assurance immatriculé à l'ORIAS sous le n° 25000463 (www.orias.fr).</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Thomas Georget</itunes:name>
+      <itunes:email>contact@thomasvousexplique.fr</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <item>
+      <title>Le Point Patrimoine du matin — 17 décembre 2026</title>
+      <description>Le Point Patrimoine du matin du 17 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:09 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-17-point-eco-et-patrimoine</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-patrimoine/episodes/2026-12-17-point-eco-et-patrimoine.m4a" length="1169305" type="audio/x-m4a" />
+      <itunes:duration>92</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point Éco et Patrimoine — 16 décembre 2026</title>
+      <description>Point Éco et Patrimoine du 16 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Wed, 16 Dec 2026 19:31:16 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-16-point-eco-et-patrimoine</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-patrimoine/episodes/2026-12-16-point-eco-et-patrimoine.m4a" length="1325019" type="audio/x-m4a" />
+      <itunes:duration>104</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point Éco et Patrimoine — 15 décembre 2026</title>
+      <description>Point Éco et Patrimoine du 15 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Tue, 15 Dec 2026 06:07:25 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-15-point-eco-et-patrimoine</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-patrimoine/episodes/2026-12-15-point-eco-et-patrimoine.m4a" length="1234642" type="audio/x-m4a" />
+      <itunes:duration>112</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

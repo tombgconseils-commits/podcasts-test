@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Le point IA et tech du matin</title>
+    <link>https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/</link>
+    <description>Chaque matin, deux points de 3 minutes : l'IA pour gagner du temps, puis l'actualité tech (photo, vidéo, Apple, Tesla, SpaceX). Informations valables à la date de publication, à vérifier. Textes préparés avec l'aide de l'IA, voix générée par IA.</description>
+    <language>fr-fr</language>
+    <copyright>© 2026 Thomas Georget</copyright>
+    <lastBuildDate>Sat, 19 Dec 2026 08:39:05 +0100</lastBuildDate>
+    <image>
+      <url>https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/cover.jpg</url>
+      <title>Le point IA et tech du matin</title>
+      <link>https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/</link>
+    </image>
+    <itunes:image href="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/cover.jpg" />
+    <itunes:author>Thomas Georget</itunes:author>
+    <itunes:summary>Chaque matin, deux points de 3 minutes : l'IA pour gagner du temps, puis l'actualité tech (photo, vidéo, Apple, Tesla, SpaceX). Informations valables à la date de publication, à vérifier. Textes préparés avec l'aide de l'IA, voix générée par IA.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Thomas Georget</itunes:name>
+      <itunes:email>contact@thomasvousexplique.fr</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology" />
+    <item>
+      <title>Le Point IA et Tech du matin — 19 décembre 2026</title>
+      <description>Le Point IA et Tech du matin du 19 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Sat, 19 Dec 2026 08:39:05 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-19-point-ia-tech-du-matin</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/episodes/2026-12-19-point-ia-tech-du-matin.m4a" length="5290944" type="audio/x-m4a" />
+      <itunes:duration>416</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point Tech — 17 décembre 2026</title>
+      <description>Point Tech du 17 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:09 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-17-point-tech</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/episodes/2026-12-17-point-tech.m4a" length="1405775" type="audio/x-m4a" />
+      <itunes:duration>110</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point IA — 17 décembre 2026</title>
+      <description>Point IA du 17 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:09 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-17-point-ia</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/episodes/2026-12-17-point-ia.m4a" length="1417275" type="audio/x-m4a" />
+      <itunes:duration>111</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point Tech — 16 décembre 2026</title>
+      <description>Point Tech du 16 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Wed, 16 Dec 2026 19:31:16 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-16-point-tech</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/episodes/2026-12-16-point-tech.m4a" length="1497237" type="audio/x-m4a" />
+      <itunes:duration>118</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point IA — 16 décembre 2026</title>
+      <description>Point IA du 16 décembre 2026. Informations valables à la date de publication, à vérifier ; jamais des conseils en investissement.</description>
+      <pubDate>Wed, 16 Dec 2026 19:31:16 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-16-point-ia</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/episodes/2026-12-16-point-ia.m4a" length="1417870" type="audio/x-m4a" />
+      <itunes:duration>112</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point Tech — 15 décembre 2026</title>
+      <description>Point Tech du 15 décembre 2026. Informations valables à la date de publication, à vérifier.</description>
+      <pubDate>Tue, 15 Dec 2026 06:10:19 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-15-point-tech</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/episodes/2026-12-15-point-tech.m4a" length="1478975" type="audio/x-m4a" />
+      <itunes:duration>132</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Point IA — 15 décembre 2026</title>
+      <description>Point IA du 15 décembre 2026. Informations valables à la date de publication, à vérifier.</description>
+      <pubDate>Tue, 15 Dec 2026 06:04:56 +0100</pubDate>
+      <guid isPermaLink="false">public-podcasts-du-matin-2026-12-15-point-ia</guid>
+      <enclosure url="https://tombgconseils-commits.github.io/podcasts-test/point-ia-tech/episodes/2026-12-15-point-ia.m4a" length="1490104" type="audio/x-m4a" />
+      <itunes:duration>135</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
